@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47cc87df9c1b1294e9a46f146b565dad, type: 3}
+  m_Name: CharacterStats
+  m_EditorClassIdentifier: 
+  className: DefaultCharacterStats
+  classIcon: {fileID: 0}
+  maxLevel: 1000
+  baseEXPRequirement: 100
+  expLinearGrowth: 50
+  expExponentGrowth: 1.5
+  pointsPerLevel: 5
+  startingSTR: 1
+  startingINT: 1
+  startingAGI: 1
+  startingEND: 1
+  startingWIS: 1
+  bonusPointsToAllocate: 50
+  BaseAD: 5
+  BaseAP: 5
+  BaseHP: 100
+  BaseDefense: 10
+  BaseAttackSpeed: 10
+  BaseCritRate: 5
+  BaseCritDamage: 150
+  BaseEvasion: 2
+  BaseTenacity: 0
+  HPPerLevel: 8
+  DefensePerLevel: 0.3
+  EvasionPerLevel: 0.01
+  TenacityPerLevel: 0.02
+  STRtoAD: 0.5
+  INTtoAP: 0.5
+  ENDtoHP: 12
+  ENDtoDefense: 0.4
+  WIStoDefense: 0.4
+  AGItoAttackSpeed: 1
+  AGItoCritRate: 0.15
+  AGItoEvasion: 0.1
+  WIStoTenacity: 0.15
+  weaponSTRScaling: 0.01
+  weaponINTScaling: 0.01
+  attributeSoftCap: 300
+  postSoftCapEfficiency: 0.5
+  baseEvasionCap: 40
+  totalEvasionCap: 80
+  baseCritRateCap: 60
+  totalCritRateCap: 100
+  baseTenacityCap: 40
+  totalTenacityCap: 80
+  maxPenetration: 100
+  enableTranscendence: 0
+  maxTranscendenceLevel: 100
+  transcendenceEXPMultiplier: 10
+  designNotes: "=== TURN-BASED RPG SCALING ===\nWeapons are PRIMARY damage source\nAttributes
+    give moderate FLAT bonuses\nSoft caps at 300 encourage balanced builds\n\n===
+    DAMAGE FORMULA ===\nAD = BaseAD + WeaponAD + (WeaponAD \xD7 STR \xD7 0.01) +
+    (STR \xD7 0.5) + ItemAD\nExample at Lv100, 150 weapon, 100 STR:\n  = 5 + 150
+    + (150\xD7100\xD70.01) + (100\xD70.5) + items\n  = 355+ AD\n\n=== ATTACK SPEED
+    ===\nBase: 10, AGI: 1.0 per point\nDetermines turn order in battle (higher =
+    faster)\n\n=== SOFT CAPS ===\nFirst 300 points: 100% efficiency\nAfter 300: 50%
+    efficiency\nEncourages 2-3 main stats instead of 1-stat stacking"
+  levelingReference: "=== LEVEL PROGRESSION ===\nLevel 1 \u2192 2: ~151 EXP\nLevel
+    100 \u2192 101: ~6,150 EXP\nLevel 500 \u2192 501: ~36,205 EXP\nLevel 999 \u2192
+    1000: ~81,572 EXP\n\nPoints at Lv.1000: ~4,995 (5 per level)\nOptimal: 300 in
+    2-3 stats (soft cap)\nExample: 300 STR + 300 AGI + 300 END = 900 points\nRemaining
+    4,095 points for specialization"

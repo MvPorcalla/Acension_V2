@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d10e830eeea00446a5d5166b83b5d78, type: 3}
+  m_Name: SceneManifest
+  m_EditorClassIdentifier: 
+  scenes:
+  - sceneName: 00_Disclaimer
+    category: 1
+    displayName: 00_Disclaimer
+  - sceneName: 01_Bootstrap
+    category: 0
+    displayName: 01_Bootstrap
+  - sceneName: 02_MainMenu
+    category: 1
+    displayName: 02_MainMenu
+  - sceneName: 03_CharacterCreation
+    category: 1
+    displayName: 03_CharacterCreation
+  - sceneName: 04_Cutscene
+    category: 1
+    displayName: 04_Cutscene
+  - sceneName: 05_BaseScreen
+    category: 1
+    displayName: 05_BaseScreen
